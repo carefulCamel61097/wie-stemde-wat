@@ -530,7 +530,9 @@ control, and open asking is what has actually worked on this project (§2, §3c,
 > reply from here says plainly that it is **no longer urgent** before restating the ask. Chasing a request
 > whose premise has evaporated is how you get filed under "persistent".
 >
-> **Follow-up:** nudge Zuid-Holland ~20 November (the only one still silent).
+> **Follow-up:** Zuid-Holland is the only one still silent. The ~20 November nudge was **not sent** (the
+> block had lifted, so there was nothing urgent to nudge about). Decide again mid-December: either one
+> short nudge or park it, since `/roles` is now insurance rather than a fix.
 > Four parallel threads: one reply is enough to unblock that province.
 >
 > **Replies so far (3 of 4):**
@@ -542,8 +544,9 @@ control, and open asking is what has actually worked on this project (§2, §3c,
 >   answer: they will not grant access to the shielded API, **"zeker niet nu jouw andere route weer werkt"**,
 >   and take no further action now. **But:** if it breaks again, tell him, and **they will go to Notubiz to
 >   establish the nature of the measure**. He is explicit that this does not automatically mean consent,
->   because it depends on Notubiz's reason. Acknowledged 2026-12-02 and said we would not come back unless
->   it stops working, which is what lets him close the file and still act later.
+>   because it depends on Notubiz's reason. An acknowledgement was drafted 2026-12-02 but **not sent**: his
+>   mail asks for nothing and closes the file itself, so a reply would only be noise. If it ever does go
+>   out it should promise restraint, that is what lets him keep the file closed and still act later.
 >   **▶ RUNBOOK: if the Notubiz portal 403 returns, mail the Overijssel Statenadviseur first** (contact in
 >   the thread, not here), with the date and the exact error. He has pre-agreed to raise it with Notubiz,
 >   which is further than any other province has gone. Deliberately asking for restraint in the meantime.
