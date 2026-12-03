@@ -535,10 +535,18 @@ control, and open asking is what has actually worked on this project (§2, §3c,
 >
 > **Replies so far (3 of 4):**
 > - **Gelderland — engaged** (see below). Still the most promising.
-> - **Overijssel — acknowledged 2026-11-11** by a griffiemedewerker, as "uw tip" that they will "zorgvuldig
->   bekijken". Triage language: no owner, no timeline. Answered 2026-11-13 with the de-escalated update plus
->   **the exact sentence the griffie would need to send Notubiz**, and a question about who picks it up.
->   Mentioned Gelderland is looking at the same question.
+> - **Overijssel — CLOSED 2026-12-02, but with a standing trigger.** First reply (2026-11-11) was a
+>   griffiemedewerker treating it as "uw tip" to "zorgvuldig bekijken": no owner, no timeline. Answered
+>   2026-11-13 with the de-escalated update, **the exact sentence their griffie would need to send
+>   Notubiz**, and a question about who picks it up. That produced a **Statenadviseur**, who gave a clear
+>   answer: they will not grant access to the shielded API, **"zeker niet nu jouw andere route weer werkt"**,
+>   and take no further action now. **But:** if it breaks again, tell him, and **they will go to Notubiz to
+>   establish the nature of the measure**. He is explicit that this does not automatically mean consent,
+>   because it depends on Notubiz's reason. Acknowledged 2026-12-02 and said we would not come back unless
+>   it stops working, which is what lets him close the file and still act later.
+>   **▶ RUNBOOK: if the Notubiz portal 403 returns, mail the Overijssel Statenadviseur first** (contact in
+>   the thread, not here), with the date and the exact error. He has pre-agreed to raise it with Notubiz,
+>   which is further than any other province has gone. Deliberately asking for restraint in the meantime.
 > - **Fryslân — answered 2026-11-11** by a Statenadviseur, outside the original thread. Three points, two of
 >   them worth correcting: (a) he cannot judge the consequences of `/roles` (same question Gelderland asked,
 >   so the same written answer serves both); (b) "alle stemuitslagen staan al per fractie in Notubiz", true
