@@ -3,7 +3,7 @@
     "province": "Limburg",
     "body": "Provinciale Staten",
     "term": "2023-2027",
-    "generated_at": "2026-11-26T17:13:36+00:00",
+    "generated_at": "2026-12-04T07:30:15+00:00",
     "source": "https://limburg.bestuurlijkeinformatie.nl",
     "sourceName": "",
     "license": "Open data - Provincie Limburg (iBabs publieksportaal)",
@@ -2004,7 +2004,7 @@
       "type": "amendement",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/1b217d54-d354-4281-8e9e-8c987feefd88",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/e65b8a8a-b899-4319-875b-408179fb86dd",
       "votes": {
         "50plus": {
           "agree": 1,
@@ -2804,7 +2804,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/e3f19156-8f0a-4927-b4b2-7b3d23ec6165",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/42ac830e-5807-4b1f-ac7b-34f96d1214e1",
       "votes": {
         "bbb": {
           "agree": 7,
@@ -4704,7 +4704,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/befe2fae-a97d-4b78-8194-531daa37adc6",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/13642b3c-c703-499d-b898-05548c226280",
       "votes": {
         "bbb": {
           "agree": 9,
@@ -4779,7 +4779,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/591135f1-8019-4375-a327-51f1d9c031a4",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/e48eff2d-c03f-4ec4-8b7b-06bdb02579ed",
       "votes": {
         "bbb": {
           "agree": 9,
@@ -4929,7 +4929,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/4848925e-7a80-47b0-acae-9ca5eca210ec",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/320dafc0-2cd5-4f7f-a389-97c7b71a3a11",
       "votes": {
         "bbb": {
           "agree": 9,
@@ -5529,7 +5529,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/7f3c43a4-1867-4006-a845-29c2927eb9e6",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/0a5cd82f-b336-496e-9a29-52971b9e905e",
       "votes": {
         "bbb": {
           "agree": 9,
@@ -9734,7 +9734,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/65b49899-2c78-410f-b75e-b4cf2130a149",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/440b05cf-073b-4d72-9425-609739ec2d76",
       "votes": {
         "bbb": {
           "agree": 9,
@@ -11064,7 +11064,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/ac313580-ba7d-4832-826a-2818a1ef8425",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/cd7349ef-b0ad-4540-8a16-8fd104f81e6a",
       "votes": {
         "bbb": {
           "agree": 9,
@@ -12504,7 +12504,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/836d91e0-1da7-401d-9b0f-482f62a9cecd",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/daf3b85b-b21b-4c01-a29d-2804c774d0ea",
       "votes": {
         "bbb": {
           "agree": 9,
@@ -12864,7 +12864,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/41f6705e-e45e-482e-8458-49a151d78182",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/66f4ffc9-b83c-46b5-8ba6-c4fa60f942e8",
       "votes": {
         "50plus": {
           "agree": 1,
@@ -13314,7 +13314,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/933bd6ba-b2d8-4058-86e3-707937a8b2b5",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/e4149477-0e1c-4740-997b-5c2c14b7c8a9",
       "votes": {
         "50plus": {
           "agree": 1,
@@ -14214,7 +14214,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/5f53df98-48fc-4888-a019-ada29ed1f67e",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/f88d8580-3af3-49f7-81a2-00fe903289cc",
       "votes": {
         "50plus": {
           "agree": 1,
@@ -15364,7 +15364,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/e416f274-6044-45a9-bb8b-fe77232d234d",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/aee5e4ec-bcf8-49d1-961b-e97eaa6657ce",
       "votes": {
         "50plus": {
           "agree": 1,
@@ -22489,7 +22489,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/3d308cda-dc51-42ea-ad5d-5bc51365beab",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/74877f00-b4dd-481f-a761-90b800b43352",
       "votes": {
         "bbb": {
           "agree": 9,

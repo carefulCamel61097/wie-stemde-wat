@@ -3,7 +3,7 @@
     "province": "Nederlandse afvaardiging",
     "body": "Europees Parlement",
     "term": "2024–2029",
-    "generated_at": "2026-11-26T18:22:42+00:00",
+    "generated_at": "2026-12-04T09:02:58+00:00",
     "source": "https://howtheyvote.eu",
     "sourceName": "HowTheyVote.eu",
     "license": "Open data - HowTheyVote.eu (ODbL 1.0) op basis van hoofdelijke stemmingen (roll-call) van het Europees Parlement",
@@ -127,8 +127,8 @@
       "date": "2026-11-26",
       "title": "Reduction of methane emissions in the energy sector: postponement of certain obligations",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201321",
       "votes": {
         "pvv": {
@@ -187,8 +187,8 @@
       "date": "2026-11-26",
       "title": "Reduction of methane emissions in the energy sector: postponement of certain obligations",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "rejected",
+      "resultLabel": "Verworpen",
       "source": "https://howtheyvote.eu/votes/201499",
       "votes": {
         "pvv": {
@@ -247,8 +247,8 @@
       "date": "2026-11-26",
       "title": "Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao",
       "type": "resolutie",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201490",
       "votes": {
         "pvv": {
@@ -307,8 +307,8 @@
       "date": "2026-11-26",
       "title": "Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime",
       "type": "resolutie",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201496",
       "votes": {
         "pvv": {
@@ -367,8 +367,8 @@
       "date": "2026-11-26",
       "title": "Case of Eritrean Swedish journalist Dawit Isaak, arbitrarily detained in Eritrea",
       "type": "resolutie",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201482",
       "votes": {
         "pvv": {
@@ -427,8 +427,8 @@
       "date": "2026-11-25",
       "title": "VAT reverse-charge mechanism",
       "type": "initiatiefverslag",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/200572",
       "votes": {
         "pvv": {
@@ -487,8 +487,8 @@
       "date": "2026-11-25",
       "title": "VAT fraud: extension of the application period of the optional reverse charge mechanism and Quick Reaction Mechanism",
       "type": "overig",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/200586",
       "votes": {
         "pvv": {
@@ -547,8 +547,8 @@
       "date": "2026-11-25",
       "title": "Towards an EU strategy to protect and strengthen the international justice system and its institutions, mechanisms and partners",
       "type": "initiatiefverslag",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/200608",
       "votes": {
         "pvv": {
@@ -605,10 +605,10 @@
     {
       "id": 201352,
       "date": "2026-11-25",
-      "title": "Speeding-up environmental assessments",
+      "title": "Speeding-up environmental assessments (Omnibus VIII on environmental legislation)",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "rejected",
+      "resultLabel": "Verworpen",
       "source": "https://howtheyvote.eu/votes/201352",
       "votes": {
         "pvv": {
@@ -665,10 +665,10 @@
     {
       "id": 201445,
       "date": "2026-11-25",
-      "title": "Speeding-up environmental assessments",
+      "title": "Speeding-up environmental assessments (Omnibus VIII on environmental legislation)",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201445",
       "votes": {
         "pvv": {
@@ -723,18 +723,18 @@
       }
     },
     {
-      "id": 200977,
+      "id": 200637,
       "date": "2026-11-25",
-      "title": "Research and training programme of the European Atomic Energy Community for the period 2028-2032, complementing Horizon Europe, the Framework Programme for Research and Innovation, and providing for the Community’s contribution to the ITER project",
+      "title": "Placing on the market of genetically modified micro-organisms and the processing of organs",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/200977",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/200637",
       "votes": {
         "pvv": {
-          "agree": 5,
+          "agree": 0,
           "disagree": 0,
-          "abstain": 0
+          "abstain": 5
         },
         "vvd": {
           "agree": 4,
@@ -742,9 +742,9 @@
           "abstain": 0
         },
         "gl-pvda": {
-          "agree": 4,
+          "agree": 1,
           "disagree": 3,
-          "abstain": 0
+          "abstain": 3
         },
         "d66": {
           "agree": 3,
@@ -772,23 +772,83 @@
           "abstain": 0
         },
         "volt": {
+          "agree": 2,
+          "disagree": 0,
+          "abstain": 0
+        }
+      },
+      "totals": {
+        "agree": 17,
+        "disagree": 3
+      }
+    },
+    {
+      "id": 201119,
+      "date": "2026-11-25",
+      "title": "Placing on the market of genetically modified micro-organisms and the processing of organs",
+      "type": "wetgeving",
+      "result": "rejected",
+      "resultLabel": "Verworpen",
+      "source": "https://howtheyvote.eu/votes/201119",
+      "votes": {
+        "pvv": {
+          "agree": 0,
+          "disagree": 0,
+          "abstain": 5
+        },
+        "vvd": {
+          "agree": 0,
+          "disagree": 4,
+          "abstain": 0
+        },
+        "gl-pvda": {
+          "agree": 4,
+          "disagree": 3,
+          "abstain": 0
+        },
+        "d66": {
+          "agree": 0,
+          "disagree": 3,
+          "abstain": 0
+        },
+        "nsc": {
+          "agree": 0,
+          "disagree": 1,
+          "abstain": 0
+        },
+        "cda": {
+          "agree": 0,
+          "disagree": 3,
+          "abstain": 0
+        },
+        "sgp": {
+          "agree": 0,
+          "disagree": 1,
+          "abstain": 0
+        },
+        "bbb": {
+          "agree": 0,
+          "disagree": 2,
+          "abstain": 0
+        },
+        "volt": {
           "agree": 0,
           "disagree": 2,
           "abstain": 0
         }
       },
       "totals": {
-        "agree": 23,
-        "disagree": 5
+        "agree": 4,
+        "disagree": 19
       }
     },
     {
       "id": 201176,
       "date": "2026-11-25",
-      "title": "Objection pursuant to Rule 115(2) and (3) of the Rules of Procedure on the draft Commission Implementing Decision amending Implementing Decision (EU) 2016/2323 as regards updates to the European List of ship recycling facilities (D117805)",
+      "title": "Objection pursuant to Rule 115(2) and (3): European List of ship recycling facilities",
       "type": "resolutie",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201176",
       "votes": {
         "pvv": {
@@ -847,8 +907,8 @@
       "date": "2026-11-25",
       "title": "Media freedom and rule of law in the Czech Republic: threats to the independence of public broadcasters",
       "type": "resolutie",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201258",
       "votes": {
         "pvv": {
@@ -905,10 +965,10 @@
     {
       "id": 200563,
       "date": "2026-11-25",
-      "title": "Laying a framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest, and amending Regulation (EU) 2024/795",
+      "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/200563",
       "votes": {
         "pvv": {
@@ -965,10 +1025,10 @@
     {
       "id": 201175,
       "date": "2026-11-25",
-      "title": "Laying a framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest, and amending Regulation (EU) 2024/795",
+      "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "rejected",
+      "resultLabel": "Verworpen",
       "source": "https://howtheyvote.eu/votes/201175",
       "votes": {
         "pvv": {
@@ -1023,17 +1083,77 @@
       }
     },
     {
-      "id": 200558,
+      "id": 200977,
       "date": "2026-11-25",
-      "title": "Interim report in view of the consent procedure on a broad package of agreements to consolidate, deepen and expand the bilateral relations with the Swiss Confederation",
+      "title": "Euratom research and training programme 2028-2032",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/200558",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/200977",
+      "votes": {
+        "pvv": {
+          "agree": 5,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "vvd": {
+          "agree": 4,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "gl-pvda": {
+          "agree": 4,
+          "disagree": 3,
+          "abstain": 0
+        },
+        "d66": {
+          "agree": 3,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "nsc": {
+          "agree": 1,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "cda": {
+          "agree": 3,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "sgp": {
+          "agree": 1,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "bbb": {
+          "agree": 2,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "volt": {
+          "agree": 0,
+          "disagree": 2,
+          "abstain": 0
+        }
+      },
+      "totals": {
+        "agree": 23,
+        "disagree": 5
+      }
+    },
+    {
+      "id": 201344,
+      "date": "2026-11-25",
+      "title": "Establishing the ‘AgoraEU’ programme for the period 2028-2034, and repealing Regulations (EU) 2021/692 and (EU) 2021/818",
+      "type": "wetgeving",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/201344",
       "votes": {
         "pvv": {
           "agree": 0,
-          "disagree": 4,
+          "disagree": 5,
           "abstain": 0
         },
         "vvd": {
@@ -1062,74 +1182,14 @@
           "abstain": 0
         },
         "sgp": {
-          "agree": 1,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "bbb": {
-          "agree": 2,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "volt": {
-          "agree": 2,
-          "disagree": 0,
-          "abstain": 0
-        }
-      },
-      "totals": {
-        "agree": 23,
-        "disagree": 4
-      }
-    },
-    {
-      "id": 200606,
-      "date": "2026-11-25",
-      "title": "General budget of the European Union for the financial year 2027 - all sections",
-      "type": "begroting",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/200606",
-      "votes": {
-        "pvv": {
-          "agree": 0,
-          "disagree": 5,
-          "abstain": 0
-        },
-        "vvd": {
-          "agree": 0,
-          "disagree": 0,
-          "abstain": 4
-        },
-        "gl-pvda": {
-          "agree": 7,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "d66": {
-          "agree": 3,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "nsc": {
-          "agree": 1,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "cda": {
-          "agree": 3,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "sgp": {
           "agree": 0,
           "disagree": 1,
           "abstain": 0
         },
         "bbb": {
           "agree": 0,
-          "disagree": 0,
-          "abstain": 2
+          "disagree": 2,
+          "abstain": 0
         },
         "volt": {
           "agree": 2,
@@ -1138,8 +1198,8 @@
         }
       },
       "totals": {
-        "agree": 16,
-        "disagree": 6
+        "agree": 20,
+        "disagree": 8
       }
     },
     {
@@ -1147,8 +1207,8 @@
       "date": "2026-11-25",
       "title": "Establishing the Union support for asylum, migration and integration for the period from 2028 to 2034",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201345",
       "votes": {
         "pvv": {
@@ -1207,8 +1267,8 @@
       "date": "2026-11-25",
       "title": "Establishing the European Social Fund as part of the National and Regional Partnership Plan set out in Regulation (EU) […] [NRPPlan] establishing conditions for the implementation of the Union support to quality employment, skills and social inclusion for the period from 2028 to 2034",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201349",
       "votes": {
         "pvv": {
@@ -1267,69 +1327,9 @@
       "date": "2026-11-25",
       "title": "Establishing the Connecting Europe Facility for the period 2028-2034, amending Regulation (EU) 2024/1679 and repealing Regulation (EU) 2021/1153",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201348",
-      "votes": {
-        "pvv": {
-          "agree": 0,
-          "disagree": 5,
-          "abstain": 0
-        },
-        "vvd": {
-          "agree": 4,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "gl-pvda": {
-          "agree": 7,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "d66": {
-          "agree": 3,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "nsc": {
-          "agree": 1,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "cda": {
-          "agree": 3,
-          "disagree": 0,
-          "abstain": 0
-        },
-        "sgp": {
-          "agree": 0,
-          "disagree": 1,
-          "abstain": 0
-        },
-        "bbb": {
-          "agree": 0,
-          "disagree": 2,
-          "abstain": 0
-        },
-        "volt": {
-          "agree": 2,
-          "disagree": 0,
-          "abstain": 0
-        }
-      },
-      "totals": {
-        "agree": 20,
-        "disagree": 8
-      }
-    },
-    {
-      "id": 201344,
-      "date": "2026-11-25",
-      "title": "Establishing the 'AgoraEU' programme for the period 2028-2034, and repealing Regulations (EU) 2021/692 and (EU) 2021/818",
-      "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/201344",
       "votes": {
         "pvv": {
           "agree": 0,
@@ -1387,8 +1387,8 @@
       "date": "2026-11-25",
       "title": "Establishing Horizon Europe, the Framework Programme for Research and Innovation, for the period 2028-2034 laying down its rules for participation and dissemination, and repealing Regulation (EU) 2021/695",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/201347",
       "votes": {
         "pvv": {
@@ -1447,8 +1447,8 @@
       "date": "2026-11-25",
       "title": "Establishing Global Europe",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/200609",
       "votes": {
         "pvv": {
@@ -1507,8 +1507,8 @@
       "date": "2026-11-25",
       "title": "EU-Syria political relations",
       "type": "initiatiefverslag",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/200604",
       "votes": {
         "pvv": {
@@ -1563,22 +1563,22 @@
       }
     },
     {
-      "id": 201185,
+      "id": 200558,
       "date": "2026-11-25",
-      "title": "Draft amending budget no 3 to the general budget 2026 adjustments in expenditure, update of revenues and other technical updates",
-      "type": "begroting",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/201185",
+      "title": "EU-Switzerland broad package of agreements to consolidate, deepen and expand their bilateral relations – interim report",
+      "type": "wetgeving",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/200558",
       "votes": {
         "pvv": {
           "agree": 0,
-          "disagree": 5,
+          "disagree": 4,
           "abstain": 0
         },
         "vvd": {
-          "agree": 0,
-          "disagree": 4,
+          "agree": 4,
+          "disagree": 0,
           "abstain": 0
         },
         "gl-pvda": {
@@ -1602,13 +1602,13 @@
           "abstain": 0
         },
         "sgp": {
-          "agree": 0,
-          "disagree": 1,
+          "agree": 1,
+          "disagree": 0,
           "abstain": 0
         },
         "bbb": {
-          "agree": 0,
-          "disagree": 2,
+          "agree": 2,
+          "disagree": 0,
           "abstain": 0
         },
         "volt": {
@@ -1618,17 +1618,17 @@
         }
       },
       "totals": {
-        "agree": 16,
-        "disagree": 12
+        "agree": 23,
+        "disagree": 4
       }
     },
     {
       "id": 200559,
       "date": "2026-11-25",
-      "title": "Conclusion of a broad package of agreements to consolidate, deepen and expand the bilateral relations with the Swiss Confederation",
+      "title": "EU-Switzerland broad package of agreements to consolidate, deepen and expand their bilateral relations",
       "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/200559",
       "votes": {
         "pvv": {
@@ -1683,12 +1683,72 @@
       }
     },
     {
+      "id": 201185,
+      "date": "2026-11-25",
+      "title": "Draft amending budget No 3/2026: adjustments in expenditure, update of revenues and other technical updates",
+      "type": "begroting",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/201185",
+      "votes": {
+        "pvv": {
+          "agree": 0,
+          "disagree": 5,
+          "abstain": 0
+        },
+        "vvd": {
+          "agree": 0,
+          "disagree": 4,
+          "abstain": 0
+        },
+        "gl-pvda": {
+          "agree": 7,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "d66": {
+          "agree": 3,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "nsc": {
+          "agree": 1,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "cda": {
+          "agree": 3,
+          "disagree": 0,
+          "abstain": 0
+        },
+        "sgp": {
+          "agree": 0,
+          "disagree": 1,
+          "abstain": 0
+        },
+        "bbb": {
+          "agree": 0,
+          "disagree": 2,
+          "abstain": 0
+        },
+        "volt": {
+          "agree": 2,
+          "disagree": 0,
+          "abstain": 0
+        }
+      },
+      "totals": {
+        "agree": 16,
+        "disagree": 12
+      }
+    },
+    {
       "id": 200537,
       "date": "2026-11-25",
       "title": "Amendments to Parliament’s Rules of Procedure on proxy voting during pregnancy and immediately after childbirth",
       "type": "overig",
-      "result": null,
-      "resultLabel": null,
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
       "source": "https://howtheyvote.eu/votes/200537",
       "votes": {
         "pvv": {
@@ -1743,28 +1803,28 @@
       }
     },
     {
-      "id": 200637,
+      "id": 200606,
       "date": "2026-11-25",
-      "title": "Amending Directives 2001/18/EC and 2010/53/EU as regards the placing on the market of genetically modified micro-organisms and the processing of organs",
-      "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/200637",
+      "title": "2027 budgetary procedure: joint text",
+      "type": "begroting",
+      "result": "accepted",
+      "resultLabel": "Aangenomen",
+      "source": "https://howtheyvote.eu/votes/200606",
       "votes": {
         "pvv": {
           "agree": 0,
-          "disagree": 0,
-          "abstain": 5
-        },
-        "vvd": {
-          "agree": 4,
-          "disagree": 0,
+          "disagree": 5,
           "abstain": 0
         },
+        "vvd": {
+          "agree": 0,
+          "disagree": 0,
+          "abstain": 4
+        },
         "gl-pvda": {
-          "agree": 1,
-          "disagree": 3,
-          "abstain": 3
+          "agree": 7,
+          "disagree": 0,
+          "abstain": 0
         },
         "d66": {
           "agree": 3,
@@ -1782,14 +1842,14 @@
           "abstain": 0
         },
         "sgp": {
-          "agree": 1,
-          "disagree": 0,
+          "agree": 0,
+          "disagree": 1,
           "abstain": 0
         },
         "bbb": {
-          "agree": 2,
+          "agree": 0,
           "disagree": 0,
-          "abstain": 0
+          "abstain": 2
         },
         "volt": {
           "agree": 2,
@@ -1798,68 +1858,8 @@
         }
       },
       "totals": {
-        "agree": 17,
-        "disagree": 3
-      }
-    },
-    {
-      "id": 201119,
-      "date": "2026-11-25",
-      "title": "Amending Directives 2001/18/EC and 2010/53/EU as regards the placing on the market of genetically modified micro-organisms and the processing of organs",
-      "type": "wetgeving",
-      "result": null,
-      "resultLabel": null,
-      "source": "https://howtheyvote.eu/votes/201119",
-      "votes": {
-        "pvv": {
-          "agree": 0,
-          "disagree": 0,
-          "abstain": 5
-        },
-        "vvd": {
-          "agree": 0,
-          "disagree": 4,
-          "abstain": 0
-        },
-        "gl-pvda": {
-          "agree": 4,
-          "disagree": 3,
-          "abstain": 0
-        },
-        "d66": {
-          "agree": 0,
-          "disagree": 3,
-          "abstain": 0
-        },
-        "nsc": {
-          "agree": 0,
-          "disagree": 1,
-          "abstain": 0
-        },
-        "cda": {
-          "agree": 0,
-          "disagree": 3,
-          "abstain": 0
-        },
-        "sgp": {
-          "agree": 0,
-          "disagree": 1,
-          "abstain": 0
-        },
-        "bbb": {
-          "agree": 0,
-          "disagree": 2,
-          "abstain": 0
-        },
-        "volt": {
-          "agree": 0,
-          "disagree": 2,
-          "abstain": 0
-        }
-      },
-      "totals": {
-        "agree": 4,
-        "disagree": 19
+        "agree": 16,
+        "disagree": 6
       }
     },
     {
