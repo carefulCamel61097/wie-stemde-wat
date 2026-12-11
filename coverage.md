@@ -56,6 +56,20 @@ The marker is only written while a scope is actually serving data the collector 
 so it clears itself the moment the source works again (and the run prints a reminder to delete the
 now-pointless `known_issue` key).
 
+**A daily freshness check on the four home-refreshed provinces.** The ceiling above was the only
+thing watching the Notubiz provinces, and 45 days turned out to be far too generous: the local
+refresher has stopped twice (four skipped weeks in October 2026, three empty weeks from 2026-11-20)
+and both times the data was three weeks old before anything said so, because that script's only
+report is a log file on the home PC. `.github/workflows/freshness.yml` now runs
+`collector/check_freshness.py` every day at 19:40 UTC. It reads nothing but the `generated_at`
+stamps in `data/`, so it needs no network and cannot be geo-blocked, and it goes red when the newest
+of the four is over **10 days** old: one weekly cycle plus three days, since Task Scheduler catches a
+run missed to a sleeping PC within a day. It is the GitHub failure mail that actually reaches the
+maintainer, which is why the alarm is a red run rather than a desktop notification. It alarms at 10
+days and then **weekly**, not daily, for exactly the reason the acknowledgement mechanism exists: the
+October block lasted a month and nothing could be done about it. It also covers the one failure the
+refresher cannot report on at all, the PC simply being switched off.
+
 ## Coverage table
 
 | Scope | Category | Vendor | Method | Granularity | Item types | Items | Scope of items | Reliability |
