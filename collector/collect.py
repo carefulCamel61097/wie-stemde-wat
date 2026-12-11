@@ -1823,17 +1823,25 @@ def notubiz_events(org_id, gremium_id, term_start, end):
     return meetings
 
 
+# Each stemming on a portal page is introduced by an element carrying its id, then a votes_parties
+# block. The anchor changed with the portal redesign of late November 2026: it used to be
+# <div id="chart_<agenda_item_id>"></div>, it is now <p id="voting_title_<voting_id>">. Both are
+# accepted, and the number is returned as-is, so the caller looks the breakdown up under either id.
+NOTUBIZ_ANCHOR = re.compile(r'id="(?:chart|voting_title)_(\d+)"')
+
+
 def notubiz_parse_meeting(html):
-    """Parse a portal vergadering page into {chart_id: {fractie_name: {agree,disagree,abstain}}}.
-    Each stemming is a <div ... id="chart_<id>"> followed by a votes_parties block; within it each
-    fractie is a <li>NAME<ul> ...member <li class="in_favor|against">... </ul></li>. The member li
-    class is that member's own vote, so counting them gives exact per-fractie tallies and a fractie in
-    the 'verdeeld' (divided) side yields a real split (agree>0 and disagree>0). Member/Leden <li>s
-    carry a class or a <p>, so only the bare <li>NAME<ul> fractie rows match."""
+    """Parse a portal vergadering page into {anchor_id: {fractie_name: {agree,disagree,abstain}}},
+    where anchor_id is an agenda item id (old markup) or a voting_id (new markup). Within a stemming's
+    block each fractie is a <li>NAME<ul> ...member <li class="in_favor|against">... </ul></li>. The
+    member li class is that member's own vote, so counting them gives exact per-fractie tallies and a
+    fractie in the 'verdeeld' (divided) side yields a real split (agree>0 and disagree>0).
+    Member/Leden <li>s carry a class or a <p>, so only the bare <li>NAME<ul> fractie rows match."""
     out = {}
-    for m in re.finditer(r'id="chart_(\d+)"[^>]*></div>(.*?)'
-                         r'(?=<div class="votes_chart"|id="chart_\d+"|$)', html, re.S):
-        cid, seg, votes = int(m.group(1)), m.group(2), {}
+    anchors = [(int(m.group(1)), m.end()) for m in NOTUBIZ_ANCHOR.finditer(html)]
+    for i, (cid, start) in enumerate(anchors):
+        seg = html[start:anchors[i + 1][1] if i + 1 < len(anchors) else len(html)]
+        votes = {}
         for fm in re.finditer(r'<li>\s*([^<]+?)\s*<ul>(.*?)</ul>\s*</li>', seg, re.S):
             name = re.sub(r"\s+", " ", fm.group(1)).strip()
             inner = fm.group(2)
@@ -1872,11 +1880,12 @@ def collect_notubiz(p):
             cid = v.get("id")
             if cid in seen:
                 continue
-            fr_votes = breakdown.get(cid)
+            td = v.get("type_data") or {}
+            # The portal keys a stemming by its agenda item id (old markup) or its voting_id (new).
+            fr_votes = breakdown.get(cid) or breakdown.get(td.get("voting_id"))
             if not fr_votes:
                 continue   # no per-fractie breakdown on the portal -> can't attribute the role_ids; skip
             seen.add(cid)
-            td = v.get("type_data") or {}
             # Cross-check the parsed per-fractie totals against the API's own per-member votes.
             api_for = sum(1 for x in (td.get("votes") or []) if x.get("vote") == "in_favor")
             api_ag = sum(1 for x in (td.get("votes") or []) if x.get("vote") == "against")
