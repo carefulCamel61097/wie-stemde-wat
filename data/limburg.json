@@ -3,7 +3,7 @@
     "province": "Limburg",
     "body": "Provinciale Staten",
     "term": "2023-2027",
-    "generated_at": "2026-12-04T07:30:15+00:00",
+    "generated_at": "2026-12-10T22:48:35+00:00",
     "source": "https://limburg.bestuurlijkeinformatie.nl",
     "sourceName": "",
     "license": "Open data - Provincie Limburg (iBabs publieksportaal)",
@@ -6124,7 +6124,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/64cce197-a72b-44e0-a646-f8b0875bb84b",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/d2f60706-0a7f-4ee5-bd5e-990116d193ab",
       "votes": {
         "bbb": {
           "agree": 8,
@@ -18099,7 +18099,7 @@
       "type": "motie",
       "result": "accepted",
       "resultLabel": "Aangenomen",
-      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/2ad9d4a1-d538-41af-b7aa-2e365bb1f2fa",
+      "source": "https://limburg.bestuurlijkeinformatie.nl/Reports/Item/2dcf496b-922f-47f0-861e-01856f4ce37a",
       "votes": {
         "bbb": {
           "agree": 9,
