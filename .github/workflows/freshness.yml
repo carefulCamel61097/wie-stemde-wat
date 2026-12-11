@@ -1,0 +1,34 @@
+name: Check data freshness
+
+# The four Notubiz provinces are refreshed from a home PC, because api.notubiz.nl drops GitHub's
+# runners (coverage.md "Status van de bronnen"). That refresher reports only to a log file on that PC,
+# so when it stopped in October 2026 (four skipped weeks) and again on 2026-11-20 (the portal was
+# redesigned and the parse matched nothing), the data was three weeks old before anything said so.
+#
+# This job just reads the timestamps in data/, so it needs no network and takes seconds. A red run here
+# is the notification: GitHub mails a failed run, which is the only channel that has actually reached
+# the maintainer. It alarms once at 10 days and then weekly, not daily, so a long outage nobody can fix
+# does not train him to ignore the mail.
+#
+# 19:40 UTC is deliberate: the Thursday refresh writes at ~08:00 UTC, and keeping ~12 hours between
+# them means an hour of cron delay cannot step over a day number. See check_freshness.alarm_today.
+on:
+  schedule:
+    - cron: "40 19 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  freshness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Check the locally refreshed data files
+        run: python collector/check_freshness.py
